@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-11-30T23:08:45+09:00",
+ "generatedAt": "2026-12-01T07:50:47+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -1886,6 +1886,31 @@ window.DART_DATA = {
  ],
  "mezz": [
   {
+   "id": "dart-CB-00989664-5",
+   "issuer": "코아스템켐온",
+   "market": "코스닥",
+   "kind": "CB",
+   "series": "5",
+   "method": "사모",
+   "size": "350",
+   "coupon": "0",
+   "ytm": "4",
+   "convPrice": "1368",
+   "refix": "미확인",
+   "refixFloor": "",
+   "boardDate": "2026-11-30",
+   "issueDate": "2027-01-15",
+   "convStart": "2028-01-15",
+   "convEnd": "2029-12-15",
+   "maturity": "2030-01-15",
+   "exchangeTarget": "",
+   "rceptNo": "20261201000001",
+   "rceptDt": "2026-12-01",
+   "report": "주요사항보고서(전환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000001",
+   "src": "DART"
+  },
+  {
    "id": "dart-CB-01022902-10",
    "issuer": "애드바이오텍",
    "market": "코스닥",
@@ -1906,7 +1931,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261130001803",
    "rceptDt": "2026-11-30",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001803",
    "src": "DART"
   },
@@ -1931,7 +1956,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261130001804",
    "rceptDt": "2026-11-30",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001804",
    "src": "DART"
   },
@@ -1956,7 +1981,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261130001806",
    "rceptDt": "2026-11-30",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001806",
    "src": "DART"
   },
@@ -2033,6 +2058,31 @@ window.DART_DATA = {
    "rceptDt": "2026-11-30",
    "report": "주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001736",
+   "src": "DART"
+  },
+  {
+   "id": "dart-CB-00367695-37",
+   "issuer": "에이전트AI",
+   "market": "코스닥",
+   "kind": "CB",
+   "series": "37",
+   "method": "사모",
+   "size": "50",
+   "coupon": "4",
+   "ytm": "4",
+   "convPrice": "1293",
+   "refix": "있음",
+   "refixFloor": "최저 906원",
+   "boardDate": "2026-11-30",
+   "issueDate": "2026-12-28",
+   "convStart": "2027-12-28",
+   "convEnd": "2029-11-28",
+   "maturity": "2029-12-28",
+   "exchangeTarget": "",
+   "rceptNo": "20261130001801",
+   "rceptDt": "2026-11-30",
+   "report": "주요사항보고서(전환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001801",
    "src": "DART"
   },
   {
@@ -2881,7 +2931,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261111000409",
    "rceptDt": "2026-11-11",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000409",
    "src": "DART"
   },
@@ -7790,7 +7840,7 @@ window.DART_DATA = {
    "newShares": "",
    "rceptNo": "20261130001797",
    "rceptDt": "2026-11-30",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001797",
    "src": "DART"
   },
