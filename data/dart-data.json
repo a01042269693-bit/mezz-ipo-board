@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T04:08:27+09:00",
+ "generatedAt": "2026-11-30T12:07:41+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2531,7 +2531,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261119000286",
    "rceptDt": "2026-11-19",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000286",
    "src": "DART"
   },
@@ -2556,7 +2556,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261119000274",
    "rceptDt": "2026-11-19",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000274",
    "src": "DART"
   },
@@ -7638,6 +7638,23 @@
  ],
  "rights": [
   {
+   "id": "dart-FREE-00917861-2026-12-15",
+   "name": "슈피겐코리아",
+   "market": "코스닥",
+   "kind": "무상증자",
+   "method": "",
+   "ratio": "2",
+   "newShares": "11676788",
+   "recordDate": "2026-12-15",
+   "listingDate": "2027-01-08",
+   "boardDate": "2026-11-30",
+   "rceptNo": "20261130000621",
+   "rceptDt": "2026-11-30",
+   "report": "주요사항보고서(무상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000621",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00109286-20261127",
    "name": "대동",
    "market": "코스피",
@@ -7731,7 +7748,7 @@
    "newShares": "37690",
    "rceptNo": "20261127002032",
    "rceptDt": "2026-11-27",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002032",
    "src": "DART"
   },
@@ -7744,7 +7761,7 @@
    "newShares": "",
    "rceptNo": "20261127002030",
    "rceptDt": "2026-11-27",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002030",
    "src": "DART"
   },
@@ -7759,6 +7776,19 @@
    "rceptDt": "2026-11-27",
    "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001660",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-00276083-20261127",
+   "name": "피노",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "",
+   "rceptNo": "20261127002040",
+   "rceptDt": "2026-11-27",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002040",
    "src": "DART"
   },
   {
@@ -8313,7 +8343,7 @@
    "method": "주주배정",
    "rceptNo": "20261118000242",
    "rceptDt": "2026-11-18",
-   "report": "[기재정정]증권신고서(지분증권)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000242",
    "src": "DART",
    "recordDate": "2026-10-13",
@@ -9002,7 +9032,7 @@
    "newShares": "",
    "rceptNo": "20261105000001",
    "rceptDt": "2026-11-05",
-   "report": "주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000001",
    "src": "DART"
   },
