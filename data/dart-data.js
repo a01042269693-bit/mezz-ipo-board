@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-01T19:22:09+09:00",
+ "generatedAt": "2026-12-02T06:44:05+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2002,6 +2002,31 @@ window.DART_DATA = {
    "rceptDt": "2026-12-01",
    "report": "주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000311",
+   "src": "DART"
+  },
+  {
+   "id": "dart-CB-00398701-13",
+   "issuer": "엘앤에프",
+   "market": "코스피",
+   "kind": "CB",
+   "series": "13",
+   "method": "사모",
+   "size": "2001",
+   "coupon": "4.875",
+   "ytm": "4.875",
+   "convPrice": "85567",
+   "refix": "미확인",
+   "refixFloor": "",
+   "boardDate": "2026-12-01",
+   "issueDate": "2026-12-15",
+   "convStart": "2027-12-16",
+   "convEnd": "2031-12-05",
+   "maturity": "2031-12-01",
+   "exchangeTarget": "",
+   "rceptNo": "20261201000440",
+   "rceptDt": "2026-12-01",
+   "report": "주요사항보고서(전환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
    "src": "DART"
   },
   {
