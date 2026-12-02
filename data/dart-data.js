@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-02T06:44:05+09:00",
+ "generatedAt": "2026-12-02T16:10:57+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -1905,6 +1905,31 @@ window.DART_DATA = {
  ],
  "mezz": [
   {
+   "id": "dart-CB-00104120-5",
+   "issuer": "광진실업",
+   "market": "코스닥",
+   "kind": "CB",
+   "series": "5",
+   "method": "사모",
+   "size": "100",
+   "coupon": "3",
+   "ytm": "0",
+   "convPrice": "1518",
+   "refix": "미확인",
+   "refixFloor": "",
+   "boardDate": "2026-11-02",
+   "issueDate": "2027-01-14",
+   "convStart": "2028-01-14",
+   "convEnd": "2029-12-13",
+   "maturity": "2030-01-14",
+   "exchangeTarget": "",
+   "rceptNo": "20261202000212",
+   "rceptDt": "2026-12-02",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000212",
+   "src": "DART"
+  },
+  {
    "id": "dart-CB-00989664-5",
    "issuer": "코아스템켐온",
    "market": "코스닥",
@@ -2602,31 +2627,6 @@ window.DART_DATA = {
    "rceptDt": "2026-11-25",
    "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000596",
-   "src": "DART"
-  },
-  {
-   "id": "dart-CB-00104120-5",
-   "issuer": "광진실업",
-   "market": "코스닥",
-   "kind": "CB",
-   "series": "5",
-   "method": "사모",
-   "size": "100",
-   "coupon": "3",
-   "ytm": "0",
-   "convPrice": "1518",
-   "refix": "미확인",
-   "refixFloor": "",
-   "boardDate": "2026-11-02",
-   "issueDate": "2027-01-14",
-   "convStart": "2028-01-14",
-   "convEnd": "2029-12-13",
-   "maturity": "2030-01-14",
-   "exchangeTarget": "",
-   "rceptNo": "20261125000593",
-   "rceptDt": "2026-11-25",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
-   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000593",
    "src": "DART"
   },
   {
@@ -7882,6 +7882,45 @@ window.DART_DATA = {
  ],
  "rights": [
   {
+   "id": "dart-PAID-00350020-20261202",
+   "name": "파인디앤씨",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "2000000",
+   "rceptNo": "20261202000067",
+   "rceptDt": "2026-12-02",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000067",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01246742-20261202",
+   "name": "테크트랜스",
+   "market": "코넥스",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "2227171",
+   "rceptNo": "20261202000180",
+   "rceptDt": "2026-12-02",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000180",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01437432-20261202",
+   "name": "디티앤씨알오",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "일반공모증자",
+   "newShares": "2102312",
+   "rceptNo": "20261202000078",
+   "rceptDt": "2026-12-02",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000078",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00104120-20261201",
    "name": "광진실업",
    "market": "코스닥",
@@ -11110,7 +11149,7 @@ window.DART_DATA = {
    "newShares": "2035279",
    "rceptNo": "20261014000461",
    "rceptDt": "2026-10-14",
-   "report": "주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014000461",
    "src": "DART"
   },
@@ -13662,7 +13701,7 @@ window.DART_DATA = {
    "newShares": "2086957",
    "rceptNo": "20260907000075",
    "rceptDt": "2026-09-07",
-   "report": "주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907000075",
    "src": "DART"
   },
