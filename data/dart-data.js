@@ -1,7 +1,26 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-03T02:14:01+09:00",
+ "generatedAt": "2026-12-03T11:50:46+09:00",
  "lookbackDays": 10,
  "ipos": [
+  {
+   "id": "dart-IPO-00566418-20261203",
+   "name": "엠디에스코리아",
+   "market": "",
+   "subStart": "2026-12-14",
+   "subEnd": "2026-12-15",
+   "refund": "2026-12-17",
+   "finalPrice": "",
+   "bandLow": "9500",
+   "amount": "214",
+   "shares": "2250000",
+   "underwriter": "미래에셋증권",
+   "memo": "신고서상 모집가액(밴드 하단일 수 있음)",
+   "rceptNo": "20261203000078",
+   "rceptDt": "2026-12-03",
+   "report": "[기재정정]증권신고서(지분증권)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078",
+   "src": "DART"
+  },
   {
    "id": "dart-IPO-00566418-20261202",
    "name": "엠디에스코리아",
@@ -7920,6 +7939,36 @@ window.DART_DATA = {
  ],
  "rights": [
   {
+   "id": "dart-FREE-00129509-2026-12-18",
+   "name": "한익스프레스",
+   "market": "코스피",
+   "kind": "무상증자",
+   "method": "",
+   "ratio": "0.3",
+   "newShares": "3438403",
+   "recordDate": "2026-12-18",
+   "listingDate": "2027-01-14",
+   "boardDate": "2026-12-03",
+   "rceptNo": "20261203000093",
+   "rceptDt": "2026-12-03",
+   "report": "주요사항보고서(무상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000093",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01246742-20261203",
+   "name": "테크트랜스",
+   "market": "코넥스",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "2227171",
+   "rceptNo": "20261203000055",
+   "rceptDt": "2026-12-03",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000055",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00350020-20261202",
    "name": "파인디앤씨",
    "market": "코스닥",
@@ -9154,6 +9203,25 @@ window.DART_DATA = {
    "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000261",
    "src": "DART"
+  },
+  {
+   "id": "dart-PAID-02041694-20261111",
+   "name": "신영스팩12호",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "일반공모",
+   "rceptNo": "20261111000235",
+   "rceptDt": "2026-11-11",
+   "report": "",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000235",
+   "src": "DART",
+   "recordDate": "",
+   "subStart": "2026-11-24",
+   "subEnd": "2026-11-25",
+   "payDate": "2026-11-27",
+   "price": "2000",
+   "size": "125",
+   "offerRcept": "20261111000235"
   },
   {
    "id": "dart-PAID-01440153-20261110",
