@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-04T06:19:51+09:00",
+ "generatedAt": "2026-12-04T13:40:06+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
