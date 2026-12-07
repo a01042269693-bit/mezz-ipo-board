@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T03:17:06+09:00",
+ "generatedAt": "2026-12-07T11:59:22+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2632,7 +2632,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261126000706",
    "rceptDt": "2026-11-26",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000706",
    "src": "DART"
   },
@@ -2682,7 +2682,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261126000724",
    "rceptDt": "2026-11-26",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000724",
    "src": "DART"
   },
@@ -2707,7 +2707,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261126000731",
    "rceptDt": "2026-11-26",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000731",
    "src": "DART"
   },
@@ -8039,6 +8039,19 @@
  ],
  "rights": [
   {
+   "id": "dart-PAID-00923826-20261207",
+   "name": "일월지엠엘",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "1514385",
+   "rceptNo": "20261207000055",
+   "rceptDt": "2026-12-07",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000055",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00101044-20261204",
    "name": "에이프로젠바이오로직스",
    "market": "코스피",
@@ -8696,7 +8709,7 @@
    "newShares": "4170141",
    "rceptNo": "20261126000859",
    "rceptDt": "2026-11-26",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000859",
    "src": "DART"
   },
