@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-07T22:57:24+09:00",
+ "generatedAt": "2026-12-08T08:10:44+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2020,7 +2020,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261207000461",
    "rceptDt": "2026-12-07",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
    "src": "DART"
   },
@@ -2645,7 +2645,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261127001988",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001988",
    "src": "DART"
   },
@@ -2670,7 +2670,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261127001998",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001998",
    "src": "DART"
   },
@@ -2695,7 +2695,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261127001992",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001992",
    "src": "DART"
   },
@@ -2720,7 +2720,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261127002003",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002003",
    "src": "DART"
   },
@@ -8750,11 +8750,10 @@ window.DART_DATA = {
    "market": "코스피",
    "kind": "유상증자",
    "method": "주주배정후 실권주 일반공모",
-   "newShares": "15850000",
-   "rceptNo": "20261127001941",
+   "rceptNo": "20261127002035",
    "rceptDt": "2026-11-27",
-   "report": "주요사항보고서(유상증자결정)",
-   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001941",
+   "report": "",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002035",
    "src": "DART",
    "recordDate": "2027-01-04",
    "subStart": "2027-02-10",
@@ -8786,7 +8785,7 @@ window.DART_DATA = {
    "newShares": "2025137",
    "rceptNo": "20261127001964",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001964",
    "src": "DART"
   },
