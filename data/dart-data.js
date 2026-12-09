@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-09T06:31:33+09:00",
+ "generatedAt": "2026-12-09T15:23:11+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2018,6 +2018,31 @@ window.DART_DATA = {
   }
  ],
  "mezz": [
+  {
+   "id": "dart-EB-00152862-260",
+   "issuer": "코오롱",
+   "market": "코스피",
+   "kind": "EB",
+   "series": "260",
+   "method": "사모",
+   "size": "1000",
+   "coupon": "0",
+   "ytm": "1",
+   "convPrice": "8731",
+   "refix": "미확인",
+   "refixFloor": "",
+   "boardDate": "2026-12-09",
+   "issueDate": "2027-02-26",
+   "convStart": "2027-03-02",
+   "convEnd": "2032-01-26",
+   "maturity": "2032-02-26",
+   "exchangeTarget": "코오롱티슈진(주) KDR",
+   "rceptNo": "20261209000069",
+   "rceptDt": "2026-12-09",
+   "report": "주요사항보고서(교환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
+   "src": "DART"
+  },
   {
    "id": "dart-CB-01327092-5",
    "issuer": "라닉스",
@@ -8245,6 +8270,58 @@ window.DART_DATA = {
   }
  ],
  "rights": [
+  {
+   "id": "dart-PAID-00109019-20261209",
+   "name": "아이엠뱅크",
+   "market": "비상장",
+   "kind": "유상증자",
+   "method": "주주배정증자",
+   "newShares": "400000",
+   "rceptNo": "20261209000182",
+   "rceptDt": "2026-12-09",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000182",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-00122825-20261209",
+   "name": "프리티",
+   "market": "코스피",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "1160000",
+   "rceptNo": "20261209000074",
+   "rceptDt": "2026-12-09",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000074",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-00615723-20261209",
+   "name": "MSDI",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "877192",
+   "rceptNo": "20261209000141",
+   "rceptDt": "2026-12-09",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000141",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01245062-20261209",
+   "name": "코오롱티슈진",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "2290688",
+   "rceptNo": "20261209000047",
+   "rceptDt": "2026-12-09",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
+   "src": "DART"
+  },
   {
    "id": "dart-FREE-01101254-2027-01-05",
    "name": "케이피항공산업",
