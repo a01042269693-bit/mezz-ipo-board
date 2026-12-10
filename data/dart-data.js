@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-10T19:09:17+09:00",
+ "generatedAt": "2026-12-11T03:41:33+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -9317,7 +9317,7 @@ window.DART_DATA = {
    "newShares": "37690",
    "rceptNo": "20261127002032",
    "rceptDt": "2026-11-27",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002032",
    "src": "DART"
   },
