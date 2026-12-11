@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:22:48+09:00",
+ "generatedAt": "2026-12-12T04:56:25+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -131,7 +131,7 @@
    "memo": "신고서상 모집가액(밴드 하단일 수 있음)",
    "rceptNo": "20261201000242",
    "rceptDt": "2026-12-01",
-   "report": "[기재정정]증권신고서(지분증권)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
    "src": "DART"
   },
@@ -2714,7 +2714,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261201000011",
    "rceptDt": "2026-12-01",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000011",
    "src": "DART"
   },
@@ -2814,7 +2814,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261130001806",
    "rceptDt": "2026-11-30",
-   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001806",
    "src": "DART"
   },
@@ -2914,7 +2914,7 @@
    "exchangeTarget": "",
    "rceptNo": "20261130001801",
    "rceptDt": "2026-11-30",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001801",
    "src": "DART"
   },
