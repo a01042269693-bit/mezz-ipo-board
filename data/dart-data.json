@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:41:33+09:00",
+ "generatedAt": "2026-12-11T11:50:35+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -8321,6 +8321,19 @@
  ],
  "rights": [
   {
+   "id": "dart-PAID-00545734-20261211",
+   "name": "아미코젠",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "7200720",
+   "rceptNo": "20261211000003",
+   "rceptDt": "2026-12-11",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00122825-20261210",
    "name": "프리티",
    "market": "코스피",
@@ -8805,7 +8818,7 @@
   },
   {
    "id": "dart-PAID-00356839-20261204",
-   "name": "메디콕스",
+   "name": "중앙오션",
    "market": "코스닥",
    "kind": "유상증자",
    "method": "제3자배정증자",
@@ -16345,7 +16358,7 @@
    "newShares": "",
    "rceptNo": "20260804000545",
    "rceptDt": "2026-08-04",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000545",
    "src": "DART"
   },
