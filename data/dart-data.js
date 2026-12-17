@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-17T11:02:14+09:00",
+ "generatedAt": "2026-12-17T19:15:47+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -8553,6 +8553,71 @@ window.DART_DATA = {
  ],
  "rights": [
   {
+   "id": "dart-PAID-00188973-20261217",
+   "name": "화일약품",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "1379690",
+   "rceptNo": "20261217000405",
+   "rceptDt": "2026-12-17",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000405",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-00288343-20261217",
+   "name": "삼영이엔씨",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "20000000",
+   "rceptNo": "20261217000345",
+   "rceptDt": "2026-12-17",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000345",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-00463342-20261217",
+   "name": "폴라리스AI파마",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "1716640",
+   "rceptNo": "20261217000589",
+   "rceptDt": "2026-12-17",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000589",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01235296-20261217",
+   "name": "셀리드",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "1102973",
+   "rceptNo": "20261217000494",
+   "rceptDt": "2026-12-17",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000494",
+   "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01492217-20261217",
+   "name": "엑셀세라퓨틱스",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "일반공모증자",
+   "newShares": "3764115",
+   "rceptNo": "20261217000574",
+   "rceptDt": "2026-12-17",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000574",
+   "src": "DART"
+  },
+  {
    "id": "dart-FREE-00155586-2026-12-18",
    "name": "HLB이노베이션",
    "market": "코스닥",
@@ -9668,11 +9733,11 @@ window.DART_DATA = {
    "market": "코스닥",
    "kind": "유상증자",
    "method": "제3자배정증자",
-   "newShares": "20000000",
-   "rceptNo": "20261203000193",
+   "newShares": "12707565",
+   "rceptNo": "20261203000176",
    "rceptDt": "2026-12-03",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
-   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000193",
+   "report": "",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000176",
    "src": "DART"
   },
   {
