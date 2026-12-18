@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-18T00:59:31+09:00",
+ "generatedAt": "2026-12-18T10:11:54+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -10318,6 +10318,25 @@ window.DART_DATA = {
    "report": "[기재정정]주요사항보고서(유상증자결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000688",
    "src": "DART"
+  },
+  {
+   "id": "dart-PAID-01706509-20261125",
+   "name": "다비오",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "일반공모",
+   "rceptNo": "20261125000586",
+   "rceptDt": "2026-11-25",
+   "report": "",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586",
+   "src": "DART",
+   "recordDate": "",
+   "subStart": "2026-12-09",
+   "subEnd": "2026-12-10",
+   "payDate": "2026-12-14",
+   "price": "12300",
+   "size": "123",
+   "offerRcept": "20261125000586"
   },
   {
    "id": "dart-PAID-01141599-20261124",
