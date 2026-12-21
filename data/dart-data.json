@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:55:07+09:00",
+ "generatedAt": "2026-12-21T09:54:13+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -8808,6 +8808,19 @@
    "src": "DART"
   },
   {
+   "id": "dart-PAID-00118345-20261218",
+   "name": "디아이동일",
+   "market": "코스피",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "406052",
+   "rceptNo": "20261218000497",
+   "rceptDt": "2026-12-18",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00188973-20261217",
    "name": "화일약품",
    "market": "코스닥",
@@ -9452,7 +9465,7 @@
    "newShares": "106022",
    "rceptNo": "20261210000653",
    "rceptDt": "2026-12-10",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000653",
    "src": "DART"
   },
