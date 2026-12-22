@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-22T19:36:10+09:00",
+ "generatedAt": "2026-12-23T02:06:32+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2236,6 +2236,31 @@ window.DART_DATA = {
    "rceptDt": "2026-12-22",
    "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000536",
+   "src": "DART"
+  },
+  {
+   "id": "dart-CB-01381984-8",
+   "issuer": "SKAI",
+   "market": "코스닥",
+   "kind": "CB",
+   "series": "8",
+   "method": "사모",
+   "size": "300",
+   "coupon": "2",
+   "ytm": "2",
+   "convPrice": "1213",
+   "refix": "미확인",
+   "refixFloor": "",
+   "boardDate": "2026-12-22",
+   "issueDate": "2026-12-30",
+   "convStart": "2027-12-30",
+   "convEnd": "2056-11-30",
+   "maturity": "2056-12-30",
+   "exchangeTarget": "",
+   "rceptNo": "20261222000671",
+   "rceptDt": "2026-12-22",
+   "report": "주요사항보고서(전환사채권발행결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000671",
    "src": "DART"
   },
   {
@@ -5159,7 +5184,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261021000407",
    "rceptDt": "2026-10-21",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021000407",
    "src": "DART"
   },
@@ -9147,6 +9172,19 @@ window.DART_DATA = {
    "src": "DART"
   },
   {
+   "id": "dart-PAID-01429840-20261222",
+   "name": "아이티아이즈",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "469483",
+   "rceptNo": "20261222000669",
+   "rceptDt": "2026-12-22",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000669",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00626011-20261221",
    "name": "아이텍",
    "market": "코스닥",
@@ -10117,7 +10155,7 @@ window.DART_DATA = {
    "newShares": "1466992",
    "rceptNo": "20261210000713",
    "rceptDt": "2026-12-10",
-   "report": "주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000713",
    "src": "DART"
   },
