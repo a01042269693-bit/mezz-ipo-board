@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-22T04:20:42+09:00",
+ "generatedAt": "2026-12-22T12:00:03+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -8890,6 +8890,19 @@ window.DART_DATA = {
   }
  ],
  "rights": [
+  {
+   "id": "dart-PAID-00145668-20261222",
+   "name": "이화공영",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "2200000",
+   "rceptNo": "20261222000001",
+   "rceptDt": "2026-12-22",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001",
+   "src": "DART"
+  },
   {
    "id": "dart-PAID-00626011-20261221",
    "name": "아이텍",
