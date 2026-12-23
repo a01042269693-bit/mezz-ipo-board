@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:37:45+09:00",
+ "generatedAt": "2026-12-24T01:49:41+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -9240,6 +9240,19 @@
    "src": "DART"
   },
   {
+   "id": "dart-PAID-00475718-20261223",
+   "name": "이엠앤아이",
+   "market": "코스닥",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "3671970",
+   "rceptNo": "20261223000794",
+   "rceptDt": "2026-12-23",
+   "report": "주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794",
+   "src": "DART"
+  },
+  {
    "id": "dart-PAID-00145668-20261222",
    "name": "이화공영",
    "market": "코스닥",
@@ -10307,7 +10320,7 @@
    "newShares": "7263922",
    "rceptNo": "20261210000528",
    "rceptDt": "2026-12-10",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000528",
    "src": "DART"
   },
