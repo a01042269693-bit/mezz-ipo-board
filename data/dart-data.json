@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:02:24+09:00",
+ "generatedAt": "2026-12-29T05:16:32+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -9839,7 +9839,7 @@
    "newShares": "1160000",
    "rceptNo": "20261218000282",
    "rceptDt": "2026-12-18",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000282",
    "src": "DART"
   },
@@ -9930,7 +9930,7 @@
    "newShares": "13961520",
    "rceptNo": "20261218000399",
    "rceptDt": "2026-12-18",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000399",
    "src": "DART"
   },
