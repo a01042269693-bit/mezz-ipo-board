@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T05:16:32+09:00",
+ "generatedAt": "2026-12-29T13:07:35+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -9247,6 +9247,19 @@
   }
  ],
  "rights": [
+  {
+   "id": "dart-PAID-01141562-20261229",
+   "name": "제이디솔루션",
+   "market": "비상장",
+   "kind": "유상증자",
+   "method": "제3자배정증자",
+   "newShares": "",
+   "rceptNo": "20261229000098",
+   "rceptDt": "2026-12-29",
+   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000098",
+   "src": "DART"
+  },
   {
    "id": "dart-FREE-00623184-2027-02-15",
    "name": "오늘이엔엠",
