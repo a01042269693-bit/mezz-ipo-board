@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2026-12-30T20:01:45+09:00",
+ "generatedAt": "2026-12-31T02:14:28+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2191,7 +2191,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261230001055",
    "rceptDt": "2026-12-30",
-   "report": "",
+   "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001055",
    "src": "DART"
   },
