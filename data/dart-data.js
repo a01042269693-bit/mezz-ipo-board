@@ -1,5 +1,5 @@
 window.DART_DATA = {
- "generatedAt": "2027-01-01T20:38:43+09:00",
+ "generatedAt": "2027-01-02T02:40:03+09:00",
  "lookbackDays": 10,
  "ipos": [
   {
@@ -2735,7 +2735,7 @@ window.DART_DATA = {
    "exchangeTarget": "",
    "rceptNo": "20261222000653",
    "rceptDt": "2026-12-22",
-   "report": "주요사항보고서(전환사채권발행결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000653",
    "src": "DART"
   },
@@ -9876,7 +9876,7 @@ window.DART_DATA = {
    "newShares": "2000000",
    "rceptNo": "20261222000664",
    "rceptDt": "2026-12-22",
-   "report": "[기재정정]주요사항보고서(유상증자결정)",
+   "report": "",
    "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000664",
    "src": "DART"
   },
